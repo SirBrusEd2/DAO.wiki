@@ -84,3 +84,21 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.util.Duration;
 
 // Остальной код контроллера
+
+### Пример реализации DAO
+package com.example.lab2dao.dao;
+
+import com.example.lab2dao.model.Product;
+
+import java.util.List;
+
+public interface ProductDao {
+    void addProduct(Product product);
+    void updateProduct(Product product);
+    void deleteProduct(Product product);
+    List<Product> getAllProducts();
+    // Другие методы
+}
+
+## Заключение
+Программа Task8A-DAO предоставляет мощный инструмент для управления продуктами и тегами с помощью различных источников данных. Она поддерживает легко расширяемую архитектуру благодаря использованию паттерна DAO и архитектуры MVC.
