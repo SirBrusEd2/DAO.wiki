@@ -98,7 +98,7 @@ public interface ProductDao {
     void deleteProduct(Product product);
     List<Product> getAllProducts();
     // Другие методы
-}
-
+}```
 
 ## Заключение
+
