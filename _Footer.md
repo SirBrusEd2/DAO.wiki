@@ -68,7 +68,7 @@ XML-формат для описания структуры UI в JavaFX
 
 ### Пример контроллера
 
-```java
+java
 package com.example.lab2dao.controller;
 
 import com.example.lab2dao.dao.ExcelProductDaoImpl;
@@ -98,7 +98,7 @@ public interface ProductDao {
     void deleteProduct(Product product);
     List<Product> getAllProducts();
     // Другие методы
-}```
+}
 
 ## Заключение
-
+Программа Task8A-DAO предоставляет мощный инструмент для управления продуктами и тегами с помощью различных источников данных. Она поддерживает легко расширяемую архитектуру благодаря использованию паттерна DAO и архитектуры MVC.
